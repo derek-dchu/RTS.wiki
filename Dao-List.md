@@ -8,7 +8,7 @@ List<User> listAllUsers()
 
 
 Ticket:ticketDao
-User setTicketStatus(Ticket ticket, int status)
+Ticket setTicketStatus(Ticket ticket, int status)
 Void saveTicket(Ticket ticket)
 List<Ticket> listAllTickets()
 
