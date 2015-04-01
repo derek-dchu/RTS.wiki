@@ -1,3 +1,4 @@
+```
 User:userDao
 User getUserById(int id)
 User getUserByEmail(String email)
@@ -26,4 +27,4 @@ void removeCreditCard(CreditCard creditcard)
 
 com.mercury.rts.persistence.dao
 com.mercury.rts.persistence.dao.impl
-
+```
