@@ -16,6 +16,7 @@ String changeTicketStatus(Ticket ticket,int status)
 String changeUserStatus(User user,int status)
 
 System:
+ROLE: ROLE_USER/ROLE_ADMIN
 //User login()
 //logout
 String email(User user, String subject, String contents)
